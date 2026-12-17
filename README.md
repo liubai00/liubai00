@@ -11,16 +11,9 @@
   <a href="https://image.kunai.one/"><img src="https://img.shields.io/badge/KunAI_Studio-AI_Visual_Workbench-E11D48?style=for-the-badge" alt="KunAI Studio" /></a>
   <a href="https://blog.csdn.net/lk1048"><img src="https://img.shields.io/badge/CSDN-Tech_Blog-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN" /></a>
   <a href="https://clawhub.ai/liubai00"><img src="https://img.shields.io/badge/ClawHub-Agent_Skills-0F172A?style=for-the-badge" alt="ClawHub" /></a>
-  <img src="https://img.shields.io/badge/微信公众号-刘白聊AI-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信公众号：刘白聊AI" />
 </p>
 
 </div>
-
-## ✍️ 我在写什么
-
-我在微信公众号 **「刘白聊AI」** 连载 **《刘白的100个AI应用》**：每篇只讲一个我亲手搭起来、自己在用的 AI 应用，写清楚它解决什么问题、怎么搭、花了多少时间和钱、踩了哪些坑，最后附上可以直接抄走的提示词和配置。
-
-微信搜索「刘白聊AI」就能找到我。
 
 ## 🚀 关于我
 
@@ -94,7 +87,6 @@
 
 ## 🌍 找到我
 
-- 📮 微信公众号「刘白聊AI」：《刘白的100个AI应用》连载中
 - 🌐 [KunAI — 一站式 AI API 聚合平台](https://kunai.one/)
 - 🎨 [KunAI Studio — AI 视觉创作工作台](https://image.kunai.one/)
 - ✍️ [CSDN · 有见寒舍 — Java 与工程实践博客](https://blog.csdn.net/lk1048)
